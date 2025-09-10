@@ -15,6 +15,7 @@ If you prefer, there is also a folder in this repository called **Applications**
 - **Description:** A simple calculator with a graphical interface.  
 - **Technology:** `tkinter`  
 - **Function:** Basic operations like addition, subtraction, multiplication, and division.  
+- **Link:** [Z_Calculator](https://github.com/R3nzo2309/PythonProjects/wiki/Z_Calculator)
 
 ### 2. ❤️ Heart Drawing
 - **Description:** A program that draws a heart using Python.  
