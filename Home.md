@@ -21,6 +21,7 @@ If you prefer, there is also a folder in this repository called **Applications**
 - **Description:** A program that draws a heart using Python.  
 - **Technology:** `turtle`  
 - **Function:** A small extra project for my girlfriend’s birthday.  
+- **Link:** [Z_HeartDrawing](https://github.com/R3nzo2309/PythonProjects/wiki/Z_HearthDrawing)
 
 ---
 
